@@ -33,8 +33,8 @@
 1. 克隆项目
 
 ```powershell
-git clone <你的仓库地址>
-cd <仓库目录>
+git clone https://github.com/yubanmayi/voice-dubbing-splitter-web.git
+cd voice-dubbing-splitter-web
 ```
 
 2. 首次安装（只需一次）
